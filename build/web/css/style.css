@@ -1,0 +1,122 @@
+/* css/style.css */
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(120deg,#f6f9ff,#fffaf0);
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.header {
+  background: linear-gradient(90deg,#4b79a1,#283e51);
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+
+.form-area {
+  display: flex;
+  padding: 28px;
+  gap: 28px;
+}
+
+.form-left, .form-right {
+  flex: 1;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+input[type="text"], input[type="email"], textarea, select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  box-sizing: border-box;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.btn {
+  background: #2b7a78;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn:hover { opacity: 0.95; }
+
+.profile-card {
+  padding: 24px;
+}
+
+.profile-title {
+  display:flex;
+  align-items:center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.profile-avatar {
+  width:96px;
+  height:96px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#ffd89b,#19547b);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size: 28px;
+  font-weight:700;
+  box-shadow: 0 6px 18px rgba(25,68,88,0.12);
+}
+
+.detail-row {
+  margin-bottom: 10px;
+}
+
+.detail-row span.label { font-weight:700; color:#2b2b2b; }
+.detail-row span.value { margin-left: 8px; color:#333; }
+
+.hobbies {
+  display:flex;
+  gap: 8px;
+  flex-wrap:wrap;
+}
+
+.hobby-pill {
+  background:#eef6f6;
+  border-radius: 18px;
+  padding:6px 12px;
+  font-weight:600;
+  color:#225e5b;
+  margin-bottom: 8px;
+}
+
+.footer {
+  text-align:center;
+  padding: 14px;
+  font-size: 13px;
+  color: #6b6b6b;
+  background:#fafafa;
+}
